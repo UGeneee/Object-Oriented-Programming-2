@@ -72,3 +72,10 @@ class BloodData {
         }
     }
 }
+
+
+/**
+ parallelgogram -> quadri , should be parent of rec
+ * rhombus inhereit parallel
+ * trapezoid inheret quadri
+ **/
